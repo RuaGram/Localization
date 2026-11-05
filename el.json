@@ -255,5 +255,16 @@
     "lng_settings_show_similar_on_joined": "Εμφάνιση παρόμοιων καναλιών κατά τη συμμετοχή",
     "lng_settings_mpris_call_hangup": "Χρήση κουμπιών πολυμέσων για απάντηση ή τερματισμό κλήσεων",
     "lng_settings_show_peer_id": "Εμφάνιση Peer ID",
-    "lng_settings_show_server_config": "Εμφάνιση Server config"
+    "lng_settings_show_server_config": "Εμφάνιση Server config",
+
+    "lng_shortcuts_fast_forward": "Προώθηση επιλεγμένων μηνυμάτων",
+    "lng_shortcuts_fast_copy": "Προώθηση μηνυμάτων (χωρίς παράθεση)",
+    "lng_shortcuts_edit_previous_message": "Επεξεργασία προηγούμενου επεξεργάσιμου μηνύματος",
+    "lng_shortcuts_edit_next_message": "Επεξεργασία επόμενου επεξεργάσιμου μηνύματος",
+    "lng_shortcuts_edit_link_preview": "Προσθήκη ή επεξεργασία URL προεπισκόπησης συνδέσμου",
+    "lng_shortcuts_choose_bot_use": "Επιλογή ταυτότητας BotUse",
+    "lng_settings_hide_gram_balance": "Απόκρυψη υπολοίπου Gram χρήστη",
+    "lng_choose_account_from_tray": "Επιλογή λογαριασμού",
+    "lng_peer_ban_until": "Αποκλεισμός έως",
+    "lng_peer_ban_until_confirmation": "Ο αποκλεισμός θα αρθεί στις {date}."
 }

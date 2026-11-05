@@ -260,5 +260,16 @@
     "lng_translate_provider_url": "URL Template",
     "lng_translate_provider_unknown": "未知提供商",
     "lng_translate_provider_unavailable": "翻译提供商不可用。",
-    "lng_translate_provider_unavailable_short": "不可用"
+    "lng_translate_provider_unavailable_short": "不可用",
+
+    "lng_shortcuts_fast_forward": "转发选中的消息",
+    "lng_shortcuts_fast_copy": "转发消息（无引用）",
+    "lng_shortcuts_edit_previous_message": "编辑上一条消息",
+    "lng_shortcuts_edit_next_message": "编辑下一条消息",
+    "lng_shortcuts_edit_link_preview": "编辑链接预览",
+    "lng_shortcuts_choose_bot_use": "选择 BotUse 身份",
+    "lng_settings_hide_gram_balance": "隐藏用户的 Gram 余额",
+    "lng_choose_account_from_tray": "选择账号",
+    "lng_peer_ban_until": "封禁至",
+    "lng_peer_ban_until_confirmation": "封禁将于 {date} 自动解除。"
 }

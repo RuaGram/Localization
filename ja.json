@@ -255,5 +255,16 @@
     "lng_settings_show_similar_on_joined": "参加時に類似のチャンネルを表示",
     "lng_settings_mpris_call_hangup": "メディアボタンで通話に応答または終了",
     "lng_settings_show_peer_id": "Peer IDを表示",
-    "lng_settings_show_server_config": "Server configを表示"
+    "lng_settings_show_server_config": "Server configを表示",
+
+    "lng_shortcuts_fast_forward": "選択したメッセージを転送",
+    "lng_shortcuts_fast_copy": "メッセージを転送（引用なし）",
+    "lng_shortcuts_edit_previous_message": "前の編集可能なメッセージを編集",
+    "lng_shortcuts_edit_next_message": "次の編集可能なメッセージを編集",
+    "lng_shortcuts_edit_link_preview": "リンクプレビューのURLを追加または編集",
+    "lng_shortcuts_choose_bot_use": "BotUseのIDを選択",
+    "lng_settings_hide_gram_balance": "ユーザーのGram残高を非表示",
+    "lng_choose_account_from_tray": "アカウントを選択",
+    "lng_peer_ban_until": "次の日時まで禁止",
+    "lng_peer_ban_until_confirmation": "禁止は{date}に解除されます。"
 }

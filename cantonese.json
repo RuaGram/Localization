@@ -255,5 +255,16 @@
     "lng_settings_show_similar_on_joined": "加入時顯示相似頻道",
     "lng_settings_mpris_call_hangup": "使用媒體按鈕接聽或掛斷通話",
     "lng_settings_show_peer_id": "顯示 Peer ID",
-    "lng_settings_show_server_config": "顯示 Server config"
+    "lng_settings_show_server_config": "顯示 Server config",
+
+    "lng_shortcuts_fast_forward": "轉發所選訊息",
+    "lng_shortcuts_fast_copy": "轉發訊息（不含引用）",
+    "lng_shortcuts_edit_previous_message": "編輯上一則可編輯訊息",
+    "lng_shortcuts_edit_next_message": "編輯下一則可編輯訊息",
+    "lng_shortcuts_edit_link_preview": "新增或編輯連結預覽網址",
+    "lng_shortcuts_choose_bot_use": "選擇 BotUse 身份",
+    "lng_settings_hide_gram_balance": "隱藏用戶 Gram 餘額",
+    "lng_choose_account_from_tray": "選擇帳戶",
+    "lng_peer_ban_until": "封禁至",
+    "lng_peer_ban_until_confirmation": "封禁將於 {date} 解除。"
 }

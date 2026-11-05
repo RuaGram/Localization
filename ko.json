@@ -255,5 +255,16 @@
     "lng_settings_show_similar_on_joined": "가입할 때 유사한 채널 표시",
     "lng_settings_mpris_call_hangup": "미디어 버튼으로 통화 받기 또는 끊기",
     "lng_settings_show_peer_id": "Peer ID 표시",
-    "lng_settings_show_server_config": "Server config 표시"
+    "lng_settings_show_server_config": "Server config 표시",
+
+    "lng_shortcuts_fast_forward": "선택한 메시지 전달",
+    "lng_shortcuts_fast_copy": "메시지 전달 (인용 없이)",
+    "lng_shortcuts_edit_previous_message": "이전 편집 가능한 메시지 편집",
+    "lng_shortcuts_edit_next_message": "다음 편집 가능한 메시지 편집",
+    "lng_shortcuts_edit_link_preview": "링크 미리보기 URL 추가 또는 편집",
+    "lng_shortcuts_choose_bot_use": "BotUse 신원 선택",
+    "lng_settings_hide_gram_balance": "사용자의 Gram 잔액 숨기기",
+    "lng_choose_account_from_tray": "계정 선택",
+    "lng_peer_ban_until": "차단 종료 시간",
+    "lng_peer_ban_until_confirmation": "차단이 {date}에 해제됩니다."
 }

@@ -264,5 +264,16 @@
     "lng_settings_show_similar_on_joined": "Show similar channels when joining",
     "lng_settings_mpris_call_hangup": "Use media buttons to answer or hang up calls",
     "lng_settings_show_peer_id": "Show Peer ID",
-    "lng_settings_show_server_config": "Show Server config"
+    "lng_settings_show_server_config": "Show Server config",
+
+    "lng_shortcuts_fast_forward": "Forward selected messages",
+    "lng_shortcuts_fast_copy": "Forward messages (w/o quote)",
+    "lng_shortcuts_edit_previous_message": "Edit previous editable message",
+    "lng_shortcuts_edit_next_message": "Edit next editable message",
+    "lng_shortcuts_edit_link_preview": "Add or edit link preview URL",
+    "lng_shortcuts_choose_bot_use": "Choose BotUse identity",
+    "lng_settings_hide_gram_balance": "Hide user Gram balance",
+    "lng_choose_account_from_tray": "Choose account",
+    "lng_peer_ban_until": "Ban until",
+    "lng_peer_ban_until_confirmation": "The ban will lift at {date}."
 }

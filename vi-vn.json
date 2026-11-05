@@ -255,5 +255,16 @@
     "lng_settings_show_similar_on_joined": "Hiển thị các kênh tương tự khi tham gia",
     "lng_settings_mpris_call_hangup": "Dùng các nút đa phương tiện để trả lời hoặc kết thúc cuộc gọi",
     "lng_settings_show_peer_id": "Hiển thị Peer ID",
-    "lng_settings_show_server_config": "Hiển thị Server config"
+    "lng_settings_show_server_config": "Hiển thị Server config",
+
+    "lng_shortcuts_fast_forward": "Chuyển tiếp các tin nhắn đã chọn",
+    "lng_shortcuts_fast_copy": "Chuyển tiếp tin nhắn (không trích dẫn)",
+    "lng_shortcuts_edit_previous_message": "Chỉnh sửa tin nhắn có thể chỉnh sửa trước đó",
+    "lng_shortcuts_edit_next_message": "Chỉnh sửa tin nhắn có thể chỉnh sửa tiếp theo",
+    "lng_shortcuts_edit_link_preview": "Thêm hoặc chỉnh sửa URL xem trước liên kết",
+    "lng_shortcuts_choose_bot_use": "Chọn danh tính BotUse",
+    "lng_settings_hide_gram_balance": "Ẩn số dư Gram của người dùng",
+    "lng_choose_account_from_tray": "Chọn tài khoản",
+    "lng_peer_ban_until": "Cấm đến",
+    "lng_peer_ban_until_confirmation": "Lệnh cấm sẽ được gỡ vào {date}."
 }

@@ -255,5 +255,16 @@
     "lng_settings_show_similar_on_joined": "نمایش کانال‌های مشابه هنگام عضویت",
     "lng_settings_mpris_call_hangup": "استفاده از دکمه‌های رسانه برای پاسخ دادن یا قطع تماس‌ها",
     "lng_settings_show_peer_id": "نمایش Peer ID",
-    "lng_settings_show_server_config": "نمایش Server config"
+    "lng_settings_show_server_config": "نمایش Server config",
+
+    "lng_shortcuts_fast_forward": "ارسال پیام‌های انتخاب‌شده",
+    "lng_shortcuts_fast_copy": "ارسال پیام‌ها (بدون نقل‌قول)",
+    "lng_shortcuts_edit_previous_message": "ویرایش پیام قابل ویرایش قبلی",
+    "lng_shortcuts_edit_next_message": "ویرایش پیام قابل ویرایش بعدی",
+    "lng_shortcuts_edit_link_preview": "افزودن یا ویرایش نشانی پیش‌نمایش پیوند",
+    "lng_shortcuts_choose_bot_use": "انتخاب هویت BotUse",
+    "lng_settings_hide_gram_balance": "مخفی کردن موجودی Gram کاربر",
+    "lng_choose_account_from_tray": "انتخاب حساب",
+    "lng_peer_ban_until": "مسدود کردن تا",
+    "lng_peer_ban_until_confirmation": "مسدودیت در {date} برداشته می‌شود."
 }

@@ -260,5 +260,16 @@
     "lng_translate_provider_url": "URL Template",
     "lng_translate_provider_unknown": "未知提供者",
     "lng_translate_provider_unavailable": "翻譯提供者無法使用。",
-    "lng_translate_provider_unavailable_short": "無法使用"
+    "lng_translate_provider_unavailable_short": "無法使用",
+
+    "lng_shortcuts_fast_forward": "轉傳選取的訊息",
+    "lng_shortcuts_fast_copy": "轉傳訊息（不含引用）",
+    "lng_shortcuts_edit_previous_message": "編輯上一則訊息",
+    "lng_shortcuts_edit_next_message": "編輯下一則訊息",
+    "lng_shortcuts_edit_link_preview": "編輯連結預覽網址",
+    "lng_shortcuts_choose_bot_use": "選擇 BotUse 身分",
+    "lng_settings_hide_gram_balance": "隱藏使用者的 Gram 餘額",
+    "lng_choose_account_from_tray": "選擇帳號",
+    "lng_peer_ban_until": "封鎖至",
+    "lng_peer_ban_until_confirmation": "封鎖將於 {date} 解除。"
 }

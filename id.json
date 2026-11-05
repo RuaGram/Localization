@@ -255,5 +255,16 @@
     "lng_settings_show_similar_on_joined": "Tampilkan kanal serupa saat bergabung",
     "lng_settings_mpris_call_hangup": "Gunakan tombol media untuk menjawab atau mengakhiri panggilan",
     "lng_settings_show_peer_id": "Tampilkan Peer ID",
-    "lng_settings_show_server_config": "Tampilkan Server config"
+    "lng_settings_show_server_config": "Tampilkan Server config",
+
+    "lng_shortcuts_fast_forward": "Teruskan pesan yang dipilih",
+    "lng_shortcuts_fast_copy": "Teruskan pesan (tanpa kutipan)",
+    "lng_shortcuts_edit_previous_message": "Edit pesan sebelumnya yang dapat diedit",
+    "lng_shortcuts_edit_next_message": "Edit pesan berikutnya yang dapat diedit",
+    "lng_shortcuts_edit_link_preview": "Tambah atau edit URL pratinjau tautan",
+    "lng_shortcuts_choose_bot_use": "Pilih identitas BotUse",
+    "lng_settings_hide_gram_balance": "Sembunyikan saldo Gram pengguna",
+    "lng_choose_account_from_tray": "Pilih akun",
+    "lng_peer_ban_until": "Blokir hingga",
+    "lng_peer_ban_until_confirmation": "Pemblokiran akan berakhir pada {date}."
 }

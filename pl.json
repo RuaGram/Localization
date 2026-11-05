@@ -255,5 +255,16 @@
     "lng_settings_show_similar_on_joined": "Pokaż podobne kanały podczas dołączania",
     "lng_settings_mpris_call_hangup": "Używaj przycisków multimedialnych do odbierania lub kończenia połączeń",
     "lng_settings_show_peer_id": "Pokaż Peer ID",
-    "lng_settings_show_server_config": "Pokaż Server config"
+    "lng_settings_show_server_config": "Pokaż Server config",
+
+    "lng_shortcuts_fast_forward": "Przekaż wybrane wiadomości",
+    "lng_shortcuts_fast_copy": "Przekaż wiadomości (bez cytowania)",
+    "lng_shortcuts_edit_previous_message": "Edytuj poprzednią wiadomość możliwą do edycji",
+    "lng_shortcuts_edit_next_message": "Edytuj następną wiadomość możliwą do edycji",
+    "lng_shortcuts_edit_link_preview": "Dodaj lub edytuj adres URL podglądu linku",
+    "lng_shortcuts_choose_bot_use": "Wybierz tożsamość BotUse",
+    "lng_settings_hide_gram_balance": "Ukryj saldo Gram użytkownika",
+    "lng_choose_account_from_tray": "Wybierz konto",
+    "lng_peer_ban_until": "Zablokuj do",
+    "lng_peer_ban_until_confirmation": "Blokada zostanie zniesiona {date}."
 }

@@ -255,5 +255,16 @@
     "lng_settings_show_similar_on_joined": "Mostrar canais semelhantes ao entrar",
     "lng_settings_mpris_call_hangup": "Usar botões de mídia para atender ou desligar chamadas",
     "lng_settings_show_peer_id": "Mostrar Peer ID",
-    "lng_settings_show_server_config": "Mostrar Server config"
+    "lng_settings_show_server_config": "Mostrar Server config",
+
+    "lng_shortcuts_fast_forward": "Encaminhar mensagens selecionadas",
+    "lng_shortcuts_fast_copy": "Encaminhar mensagens (sem citação)",
+    "lng_shortcuts_edit_previous_message": "Editar mensagem editável anterior",
+    "lng_shortcuts_edit_next_message": "Editar próxima mensagem editável",
+    "lng_shortcuts_edit_link_preview": "Adicionar ou editar URL de prévia do link",
+    "lng_shortcuts_choose_bot_use": "Escolher identidade do BotUse",
+    "lng_settings_hide_gram_balance": "Ocultar saldo de Gram do usuário",
+    "lng_choose_account_from_tray": "Escolher conta",
+    "lng_peer_ban_until": "Banir até",
+    "lng_peer_ban_until_confirmation": "O banimento será encerrado em {date}."
 }

@@ -255,5 +255,16 @@
     "lng_settings_show_similar_on_joined": "Показывать похожие каналы при подписке",
     "lng_settings_mpris_call_hangup": "Использовать кнопки мультимедиа для ответа или сброса",
     "lng_settings_show_peer_id": "Показывать Peer ID",
-    "lng_settings_show_server_config": "Показывать Server config"
+    "lng_settings_show_server_config": "Показывать Server config",
+
+    "lng_shortcuts_fast_forward": "Переслать выбранные сообщения",
+    "lng_shortcuts_fast_copy": "Переслать сообщения (без цитаты)",
+    "lng_shortcuts_edit_previous_message": "Изменить предыдущее редактируемое сообщение",
+    "lng_shortcuts_edit_next_message": "Изменить следующее редактируемое сообщение",
+    "lng_shortcuts_edit_link_preview": "Добавить или изменить URL предпросмотра ссылки",
+    "lng_shortcuts_choose_bot_use": "Выбрать идентификатор BotUse",
+    "lng_settings_hide_gram_balance": "Скрыть баланс Gram пользователя",
+    "lng_choose_account_from_tray": "Выбрать аккаунт",
+    "lng_peer_ban_until": "Заблокировать до",
+    "lng_peer_ban_until_confirmation": "Блокировка будет снята {date}."
 }

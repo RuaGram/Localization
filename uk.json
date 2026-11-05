@@ -255,5 +255,16 @@
     "lng_settings_show_similar_on_joined": "Показувати схожі канали під час підписки",
     "lng_settings_mpris_call_hangup": "Використовувати мультимедійні кнопки для відповіді або завершення викликів",
     "lng_settings_show_peer_id": "Показувати Peer ID",
-    "lng_settings_show_server_config": "Показувати Server config"
+    "lng_settings_show_server_config": "Показувати Server config",
+
+    "lng_shortcuts_fast_forward": "Переслати вибрані повідомлення",
+    "lng_shortcuts_fast_copy": "Переслати повідомлення (без цитати)",
+    "lng_shortcuts_edit_previous_message": "Редагувати попереднє повідомлення, яке можна редагувати",
+    "lng_shortcuts_edit_next_message": "Редагувати наступне повідомлення, яке можна редагувати",
+    "lng_shortcuts_edit_link_preview": "Додати або змінити URL попереднього перегляду посилання",
+    "lng_shortcuts_choose_bot_use": "Вибрати ідентичність BotUse",
+    "lng_settings_hide_gram_balance": "Приховати баланс Gram користувача",
+    "lng_choose_account_from_tray": "Вибрати обліковий запис",
+    "lng_peer_ban_until": "Заблокувати до",
+    "lng_peer_ban_until_confirmation": "Блокування буде знято {date}."
 }

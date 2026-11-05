@@ -255,5 +255,16 @@
     "lng_settings_show_similar_on_joined": "Katılırken benzer kanalları göster",
     "lng_settings_mpris_call_hangup": "Aramaları cevaplamak veya sonlandırmak için medya düğmelerini kullan",
     "lng_settings_show_peer_id": "Peer ID'yi göster",
-    "lng_settings_show_server_config": "Server config'i göster"
+    "lng_settings_show_server_config": "Server config'i göster",
+
+    "lng_shortcuts_fast_forward": "Seçili mesajları ilet",
+    "lng_shortcuts_fast_copy": "Mesajları ilet (alıntı olmadan)",
+    "lng_shortcuts_edit_previous_message": "Önceki düzenlenebilir mesajı düzenle",
+    "lng_shortcuts_edit_next_message": "Sonraki düzenlenebilir mesajı düzenle",
+    "lng_shortcuts_edit_link_preview": "Bağlantı önizleme URL’sini ekle veya düzenle",
+    "lng_shortcuts_choose_bot_use": "BotUse kimliğini seç",
+    "lng_settings_hide_gram_balance": "Kullanıcının Gram bakiyesini gizle",
+    "lng_choose_account_from_tray": "Hesap seç",
+    "lng_peer_ban_until": "Şu zamana kadar yasakla",
+    "lng_peer_ban_until_confirmation": "Yasak {date} tarihinde kaldırılacak."
 }
