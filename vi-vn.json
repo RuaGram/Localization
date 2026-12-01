@@ -266,5 +266,6 @@
     "lng_settings_hide_gram_balance": "Ẩn số dư Gram của người dùng",
     "lng_choose_account_from_tray": "Chọn tài khoản",
     "lng_peer_ban_until": "Cấm đến",
-    "lng_peer_ban_until_confirmation": "Lệnh cấm sẽ được gỡ vào {date}."
+    "lng_peer_ban_until_confirmation": "Lệnh cấm sẽ được gỡ vào {date}.",
+    "lng_settings_widget_max_width": "Chiều rộng tối đa của tiện ích"
 }

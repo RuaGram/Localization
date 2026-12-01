@@ -266,5 +266,6 @@
     "lng_settings_hide_gram_balance": "Приховати баланс Gram користувача",
     "lng_choose_account_from_tray": "Вибрати обліковий запис",
     "lng_peer_ban_until": "Заблокувати до",
-    "lng_peer_ban_until_confirmation": "Блокування буде знято {date}."
+    "lng_peer_ban_until_confirmation": "Блокування буде знято {date}.",
+    "lng_settings_widget_max_width": "Максимальна ширина віджета"
 }

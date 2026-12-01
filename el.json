@@ -266,5 +266,6 @@
     "lng_settings_hide_gram_balance": "Απόκρυψη υπολοίπου Gram χρήστη",
     "lng_choose_account_from_tray": "Επιλογή λογαριασμού",
     "lng_peer_ban_until": "Αποκλεισμός έως",
-    "lng_peer_ban_until_confirmation": "Ο αποκλεισμός θα αρθεί στις {date}."
+    "lng_peer_ban_until_confirmation": "Ο αποκλεισμός θα αρθεί στις {date}.",
+    "lng_settings_widget_max_width": "Μέγιστο πλάτος γραφικού στοιχείου"
 }

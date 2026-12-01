@@ -266,5 +266,6 @@
     "lng_settings_hide_gram_balance": "Ukryj saldo Gram użytkownika",
     "lng_choose_account_from_tray": "Wybierz konto",
     "lng_peer_ban_until": "Zablokuj do",
-    "lng_peer_ban_until_confirmation": "Blokada zostanie zniesiona {date}."
+    "lng_peer_ban_until_confirmation": "Blokada zostanie zniesiona {date}.",
+    "lng_settings_widget_max_width": "Maksymalna szerokość widżetu"
 }

@@ -266,5 +266,6 @@
     "lng_settings_hide_gram_balance": "Скрыть баланс Gram пользователя",
     "lng_choose_account_from_tray": "Выбрать аккаунт",
     "lng_peer_ban_until": "Заблокировать до",
-    "lng_peer_ban_until_confirmation": "Блокировка будет снята {date}."
+    "lng_peer_ban_until_confirmation": "Блокировка будет снята {date}.",
+    "lng_settings_widget_max_width": "Максимальная ширина виджета"
 }

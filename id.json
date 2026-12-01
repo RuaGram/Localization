@@ -266,5 +266,6 @@
     "lng_settings_hide_gram_balance": "Sembunyikan saldo Gram pengguna",
     "lng_choose_account_from_tray": "Pilih akun",
     "lng_peer_ban_until": "Blokir hingga",
-    "lng_peer_ban_until_confirmation": "Pemblokiran akan berakhir pada {date}."
+    "lng_peer_ban_until_confirmation": "Pemblokiran akan berakhir pada {date}.",
+    "lng_settings_widget_max_width": "Lebar maksimum widget"
 }

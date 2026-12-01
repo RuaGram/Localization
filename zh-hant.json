@@ -271,5 +271,6 @@
     "lng_settings_hide_gram_balance": "隱藏使用者的 Gram 餘額",
     "lng_choose_account_from_tray": "選擇帳號",
     "lng_peer_ban_until": "封鎖至",
-    "lng_peer_ban_until_confirmation": "封鎖將於 {date} 解除。"
+    "lng_peer_ban_until_confirmation": "封鎖將於 {date} 解除。",
+    "lng_settings_widget_max_width": "小组件最大寬度"
 }

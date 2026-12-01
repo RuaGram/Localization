@@ -275,5 +275,6 @@
     "lng_settings_hide_gram_balance": "Hide user Gram balance",
     "lng_choose_account_from_tray": "Choose account",
     "lng_peer_ban_until": "Ban until",
-    "lng_peer_ban_until_confirmation": "The ban will lift at {date}."
+    "lng_peer_ban_until_confirmation": "The ban will lift at {date}.",
+    "lng_settings_widget_max_width": "Maximum widget width"
 }

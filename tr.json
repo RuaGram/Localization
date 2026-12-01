@@ -266,5 +266,6 @@
     "lng_settings_hide_gram_balance": "Kullanıcının Gram bakiyesini gizle",
     "lng_choose_account_from_tray": "Hesap seç",
     "lng_peer_ban_until": "Şu zamana kadar yasakla",
-    "lng_peer_ban_until_confirmation": "Yasak {date} tarihinde kaldırılacak."
+    "lng_peer_ban_until_confirmation": "Yasak {date} tarihinde kaldırılacak.",
+    "lng_settings_widget_max_width": "Maksimum widget genişliği"
 }

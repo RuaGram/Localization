@@ -266,5 +266,6 @@
     "lng_settings_hide_gram_balance": "Ocultar saldo de Gram do usuário",
     "lng_choose_account_from_tray": "Escolher conta",
     "lng_peer_ban_until": "Banir até",
-    "lng_peer_ban_until_confirmation": "O banimento será encerrado em {date}."
+    "lng_peer_ban_until_confirmation": "O banimento será encerrado em {date}.",
+    "lng_settings_widget_max_width": "Largura máxima do widget"
 }

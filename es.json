@@ -266,5 +266,6 @@
     "lng_settings_hide_gram_balance": "Ocultar el saldo de Gram del usuario",
     "lng_choose_account_from_tray": "Elegir cuenta",
     "lng_peer_ban_until": "Bloquear hasta",
-    "lng_peer_ban_until_confirmation": "El bloqueo se levantará el {date}."
+    "lng_peer_ban_until_confirmation": "El bloqueo se levantará el {date}.",
+    "lng_settings_widget_max_width": "Ancho máximo del widget"
 }

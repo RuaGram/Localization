@@ -266,5 +266,6 @@
     "lng_settings_hide_gram_balance": "مخفی کردن موجودی Gram کاربر",
     "lng_choose_account_from_tray": "انتخاب حساب",
     "lng_peer_ban_until": "مسدود کردن تا",
-    "lng_peer_ban_until_confirmation": "مسدودیت در {date} برداشته می‌شود."
+    "lng_peer_ban_until_confirmation": "مسدودیت در {date} برداشته می‌شود.",
+    "lng_settings_widget_max_width": "حداکثر عرض ویجت"
 }

@@ -266,5 +266,6 @@
     "lng_settings_hide_gram_balance": "ユーザーのGram残高を非表示",
     "lng_choose_account_from_tray": "アカウントを選択",
     "lng_peer_ban_until": "次の日時まで禁止",
-    "lng_peer_ban_until_confirmation": "禁止は{date}に解除されます。"
+    "lng_peer_ban_until_confirmation": "禁止は{date}に解除されます。",
+    "lng_settings_widget_max_width": "ウィジェットの最大幅"
 }

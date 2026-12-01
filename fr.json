@@ -266,5 +266,6 @@
     "lng_settings_hide_gram_balance": "Masquer le solde Gram de l’utilisateur",
     "lng_choose_account_from_tray": "Choisir un compte",
     "lng_peer_ban_until": "Bannir jusqu’au",
-    "lng_peer_ban_until_confirmation": "Le bannissement sera levé le {date}."
+    "lng_peer_ban_until_confirmation": "Le bannissement sera levé le {date}.",
+    "lng_settings_widget_max_width": "Largeur maximale du widget"
 }

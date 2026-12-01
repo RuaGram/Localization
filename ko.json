@@ -266,5 +266,6 @@
     "lng_settings_hide_gram_balance": "사용자의 Gram 잔액 숨기기",
     "lng_choose_account_from_tray": "계정 선택",
     "lng_peer_ban_until": "차단 종료 시간",
-    "lng_peer_ban_until_confirmation": "차단이 {date}에 해제됩니다."
+    "lng_peer_ban_until_confirmation": "차단이 {date}에 해제됩니다.",
+    "lng_settings_widget_max_width": "위젯 최대 너비"
 }
